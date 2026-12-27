@@ -16,8 +16,10 @@ associated entities.
 
 ## Install
 
-[Quiztractor in the Chrome Web Store](https://chromewebstore.google.com/detail/fjommcoibagimcmfnbbjloibfabcbhpc),
-for Chrome and other browsers that can install from the Chrome Web Store.
+- [Quiztractor in Firefox Add-ons](https://addons.mozilla.org/firefox/addon/quiztractor/),
+  for Firefox (140 or later) and Firefox for Android (142 or later).
+- [Quiztractor in the Chrome Web Store](https://chromewebstore.google.com/detail/fjommcoibagimcmfnbbjloibfabcbhpc),
+  for Chrome and other browsers that can install from the Chrome Web Store.
 
 To build it yourself and load it by hand, in Firefox or in Chrome, see [Development](#development).
 
