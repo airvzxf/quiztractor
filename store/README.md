@@ -99,6 +99,10 @@ trader or non-trader declaration, which Google
 
 ## AMO
 
+- **Description:** after pasting it, put `quiz.md` and `quiz.json` between backticks, in every
+  language. As plain text, AMO turns the first one into a link to a website that is not ours,
+  because `.md` is a country domain; between backticks, both come out as code. Do it only on AMO:
+  in `listing-*.md` and on the Chrome Web Store the two names stay as plain text.
 - **Data collected:** none; the manifest already declares it
   (`data_collection_permissions: none`), because nothing leaves the computer.
 - **Firefox for Android:** compatible. Version 0.3.0 was tested on 2026-12-23 with Firefox 162 on
