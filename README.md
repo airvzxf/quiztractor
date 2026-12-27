@@ -29,7 +29,9 @@ To build it yourself and load it by hand, in Firefox or in Chrome, see [Developm
   with free navigation, also the other ones. It downloads `<course-unit-title>.zip` with:
   - `quiz.md`: the quiz in readable form;
   - `quiz.json`: the same data in a structured format;
-  - `quiz/`: the images of the question text and of the options.
+  - `quiz/`: the images of the question text and of the options. An image hosted outside your
+    Moodle is not downloaded: `quiz.md` links to its original address, and the extension tells you
+    so after the export.
 - **Export the review**: in the review of a finished attempt (`review.php`) the same button
   downloads `<course-unit-title>-review.zip` with what you answered, whether each question and
   option was correct (✅ ◐ ❌ ➖), the score, the summary of the attempt and, when Moodle shows
